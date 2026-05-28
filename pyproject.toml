@@ -17,6 +17,7 @@ dependencies = [
     "yara-python>=4.3.0",
     "rich>=13.0.0",
     "click>=8.1.0",
+    "PyQt6>=6.5.0",
 ]
 
 [project.optional-dependencies]
@@ -27,6 +28,9 @@ dev = [
 
 [project.scripts]
 pyscan = "pyscan_av.cli:main"
+
+[project.gui-scripts]
+pyscan-gui = "pyscan_av.gui.app:run_gui"
 
 [tool.setuptools.packages.find]
 where = ["src"]
